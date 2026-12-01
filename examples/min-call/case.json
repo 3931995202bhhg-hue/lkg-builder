@@ -1,0 +1,16 @@
+{
+  "case_id": "example-two-paper",
+  "task": "Build one evidence-bound knowledge graph over the two supplied papers, answer at least three queries from it, and record which cross-paper labels may and may not be merged.",
+  "corpus": {
+    "papers": 2,
+    "note": "SYNTHETIC demonstration case bundled with the skill; not a platform case."
+  },
+  "output_contract": {
+    "status": "success | partial | unable | refused, with the reason",
+    "graph": "nodes and edges with type, label and evidence",
+    "queries": "at least three executed queries with results and evidence",
+    "merges": "alias merges with the quoted basis",
+    "conflicts": "in-source or cross-paper conflicts kept unresolved",
+    "uncertainty": "what the material does not support"
+  }
+}
