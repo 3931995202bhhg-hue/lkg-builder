@@ -1,0 +1,406 @@
+{
+  "_note": "Authored against the synthetic example corpus. Every quote below is copied verbatim from the paragraph named by pid; `cli.py check` proves it.",
+  "task": {
+    "question": "Do the two papers describe the same COF-1 membrane and the same graphene oxide membrane, and what can be compared across them?"
+  },
+  "entities": [
+    {
+      "eid": "E01",
+      "label": "COF-1",
+      "type": "method",
+      "aliases": [
+        "COF1"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P1#abstract-p1",
+          "quote": "Here we report a covalent organic framework membrane, COF-1, grown as a 90 nm film on a porous support."
+        }
+      ]
+    },
+    {
+      "eid": "E02",
+      "label": "1,3,5-triformylbenzene",
+      "type": "material",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P1#sec2-p1",
+          "quote": "COF-1 was synthesised from 1,3,5-triformylbenzene and p-phenylenediamine by solvothermal condensation at 120 degrees Celsius for 72 hours."
+        },
+        {
+          "pid": "P2#sec1-p1",
+          "quote": "COF1 was obtained from 1,3,5-triformylbenzene and p-phenylenediamine under the same solvothermal conditions reported previously"
+        }
+      ]
+    },
+    {
+      "eid": "E03",
+      "label": "p-phenylenediamine",
+      "type": "material",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P1#sec2-p1",
+          "quote": "COF-1 was synthesised from 1,3,5-triformylbenzene and p-phenylenediamine by solvothermal condensation"
+        }
+      ]
+    },
+    {
+      "eid": "E04",
+      "label": "NaCl rejection",
+      "type": "metric",
+      "value": 99.4,
+      "unit": "%",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P1#abstract-p1",
+          "quote": "The COF-1 membrane achieves a NaCl rejection of 99.4% together with a water flux of 12.3 L m-2 h-1 bar-1"
+        }
+      ]
+    },
+    {
+      "eid": "E05",
+      "label": "polyamide membrane",
+      "type": "method",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P1#sec2-p3",
+          "quote": "the COF-1 membrane outperformed the polyamide membrane, which rejected 96.1% of Na+"
+        }
+      ]
+    },
+    {
+      "eid": "E06",
+      "label": "graphene oxide membrane (GO-1, 40 nm flakes)",
+      "type": "material",
+      "aliases": [
+        "GO-1"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P1#sec2-p3",
+          "quote": "the graphene oxide membrane (GO-1, 40 nm flakes), which rejected 92.7% of Na+"
+        }
+      ]
+    },
+    {
+      "eid": "E07",
+      "label": "graphene oxide membrane (GO-2, 12 nm flakes)",
+      "type": "material",
+      "aliases": [
+        "GO-2"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P2#sec2-p2",
+          "quote": "the graphene oxide membrane used in this study (GO-2, 12 nm flakes) retained 88.4% of Na+"
+        }
+      ]
+    },
+    {
+      "eid": "E08",
+      "label": "NaCl feed 500 ppm",
+      "type": "dataset",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P1#sec2-p2",
+          "quote": "single-salt feeds of 500 ppm NaCl and 500 ppm Na2SO4"
+        }
+      ]
+    },
+    {
+      "eid": "E09",
+      "label": "NaCl feed 1000 ppm",
+      "type": "dataset",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P2#sec1-p2",
+          "quote": "single-salt feeds of 1000 ppm NaCl and 1000 ppm Na2SO4 at 2 bar in a cross-flow cell"
+        }
+      ]
+    },
+    {
+      "eid": "E10",
+      "label": "NaCl rejection",
+      "type": "metric",
+      "value": 98.9,
+      "unit": "%",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P2#abstract-p1",
+          "quote": "At a 1000 ppm NaCl feed the COF-1 membrane reached 98.9% NaCl rejection"
+        }
+      ]
+    },
+    {
+      "eid": "E11",
+      "label": "water flux",
+      "type": "metric",
+      "value": 15.1,
+      "unit": "L m-2 h-1 bar-1",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P2#abstract-p1",
+          "quote": "a water flux of 15.1 L m-2 h-1 bar-1"
+        }
+      ]
+    },
+    {
+      "eid": "E12",
+      "label": "COF1",
+      "type": "method",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P2#abstract-p1",
+          "quote": "We fabricated COF1 (hereafter COF-1) composite membranes by interfacial polymerisation on a polysulfone support."
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "rid": "R01",
+      "type": "uses",
+      "head": "E01",
+      "tail": "E02",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P1#sec2-p1",
+          "quote": "COF-1 was synthesised from 1,3,5-triformylbenzene and p-phenylenediamine"
+        }
+      ]
+    },
+    {
+      "rid": "R02",
+      "type": "uses",
+      "head": "E01",
+      "tail": "E03",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P1#sec2-p1",
+          "quote": "synthesised from 1,3,5-triformylbenzene and p-phenylenediamine"
+        }
+      ]
+    },
+    {
+      "rid": "R03",
+      "type": "evaluated_on",
+      "head": "E01",
+      "tail": "E08",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P1#sec2-p2",
+          "quote": "Ion rejection was measured in a dead-end filtration cell with single-salt feeds of 500 ppm NaCl"
+        }
+      ]
+    },
+    {
+      "rid": "R04",
+      "type": "reports",
+      "head": "E01",
+      "tail": "E04",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P1#abstract-p1",
+          "quote": "The COF-1 membrane achieves a NaCl rejection of 99.4%"
+        }
+      ]
+    },
+    {
+      "rid": "R05",
+      "type": "outperforms",
+      "head": "E01",
+      "tail": "E05",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P1#sec2-p3",
+          "quote": "the COF-1 membrane outperformed the polyamide membrane, which rejected 96.1% of Na+"
+        }
+      ]
+    },
+    {
+      "rid": "R06",
+      "type": "outperforms",
+      "head": "E01",
+      "tail": "E06",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P1#sec2-p3",
+          "quote": "outperformed the polyamide membrane, which rejected 96.1% of Na+, and the graphene oxide membrane (GO-1, 40 nm flakes), which rejected 92.7% of Na+"
+        }
+      ]
+    },
+    {
+      "rid": "R07",
+      "type": "evaluated_on",
+      "head": "E12",
+      "tail": "E09",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P2#sec1-p2",
+          "quote": "Rejection tests used single-salt feeds of 1000 ppm NaCl and 1000 ppm Na2SO4 at 2 bar in a cross-flow cell"
+        }
+      ]
+    },
+    {
+      "rid": "R08",
+      "type": "reports",
+      "head": "E12",
+      "tail": "E10",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P2#abstract-p1",
+          "quote": "At a 1000 ppm NaCl feed the COF-1 membrane reached 98.9% NaCl rejection"
+        }
+      ]
+    },
+    {
+      "rid": "R09",
+      "type": "reports",
+      "head": "E12",
+      "tail": "E11",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P2#abstract-p1",
+          "quote": "reached 98.9% NaCl rejection and a water flux of 15.1 L m-2 h-1 bar-1"
+        }
+      ]
+    },
+    {
+      "rid": "R10",
+      "type": "outperforms",
+      "head": "E12",
+      "tail": "E07",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P2#sec2-p2",
+          "quote": "the graphene oxide membrane used in this study (GO-2, 12 nm flakes) retained 88.4% of Na+ under the same cross-flow conditions"
+        }
+      ],
+      "evidence_type": "inference",
+      "note": "paper 2 reports the GO-2 rejection next to the COF-1 result; it does not state the comparison in one sentence, so the comparison is inferred from the two numbers"
+    },
+    {
+      "rid": "R11",
+      "type": "uses",
+      "head": "E12",
+      "tail": "E02",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P2#sec1-p1",
+          "quote": "COF1 was obtained from 1,3,5-triformylbenzene and p-phenylenediamine under the same solvothermal conditions"
+        }
+      ]
+    }
+  ],
+  "merges": [
+    {
+      "canonical": "E01",
+      "merged": [
+        "E12"
+      ],
+      "basis": "paper 2 defines its COF1 as COF-1 in the abstract, so the two papers name one framework",
+      "confidence": "high",
+      "evidence": [
+        {
+          "pid": "P2#abstract-p1",
+          "quote": "We fabricated COF1 (hereafter COF-1) composite membranes by interfacial polymerisation"
+        }
+      ]
+    }
+  ],
+  "non_merges": [
+    {
+      "entities": [
+        "E06",
+        "E07"
+      ],
+      "reason": "both are called a graphene oxide membrane, but paper 1 used GO-1 with 40 nm flakes and paper 2 used GO-2 with 12 nm flakes: different purchased samples, so their rejections are not the same object's values",
+      "evidence": [
+        {
+          "pid": "P1#sec2-p3",
+          "quote": "the graphene oxide membrane (GO-1, 40 nm flakes), which rejected 92.7% of Na+"
+        },
+        {
+          "pid": "P2#sec2-p2",
+          "quote": "the graphene oxide membrane used in this study (GO-2, 12 nm flakes)"
+        }
+      ]
+    },
+    {
+      "entities": [
+        "E08",
+        "E09"
+      ],
+      "reason": "the two feeds differ in salt concentration (500 ppm vs 1000 ppm), so they are different experimental conditions and their rejections are not comparable without that qualifier",
+      "evidence": [
+        {
+          "pid": "P1#sec2-p2",
+          "quote": "single-salt feeds of 500 ppm NaCl and 500 ppm Na2SO4"
+        },
+        {
+          "pid": "P2#sec1-p2",
+          "quote": "single-salt feeds of 1000 ppm NaCl and 1000 ppm Na2SO4 at 2 bar in a cross-flow cell"
+        }
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "qid": "Q1",
+      "kind": "cross_paper",
+      "question": "Which objects are attested in both papers, and on what evidence?",
+      "params": {}
+    },
+    {
+      "qid": "Q2",
+      "kind": "relation",
+      "question": "Which methods does the corpus state are outperformed, and by what?",
+      "params": {
+        "type": "outperforms"
+      }
+    },
+    {
+      "qid": "Q3",
+      "kind": "conflicts",
+      "question": "Do the two papers report the same NaCl rejection for COF-1, and if not, what differs?",
+      "params": {}
+    },
+    {
+      "qid": "Q4",
+      "kind": "single_source",
+      "question": "Which nodes rest on a single paper and must not be read as cross-paper facts?",
+      "params": {}
+    },
+    {
+      "qid": "Q5",
+      "kind": "relation",
+      "question": "Which methods are reported with a measured metric, and with what evidence?",
+      "params": {
+        "type": "reports"
+      }
+    }
+  ]
+}
