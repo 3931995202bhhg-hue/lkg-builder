@@ -1,0 +1,310 @@
+{
+ "_note": "Controlled vocabulary enforced by the gates. ALLOWED lists every legal (relation, head type, tail type) combination.",
+ "entity_types": [
+  {
+   "name": "researcher",
+   "meaning": "a person credited with the work"
+  },
+  {
+   "name": "method",
+   "meaning": "a technique, model architecture or procedure"
+  },
+  {
+   "name": "material",
+   "meaning": "a physical/chemical material, sample or compound"
+  },
+  {
+   "name": "task",
+   "meaning": "a problem being solved or a benchmark task"
+  },
+  {
+   "name": "dataset",
+   "meaning": "a dataset, corpus or benchmark set"
+  },
+  {
+   "name": "metric",
+   "meaning": "a measured quantity with a value and unit"
+  },
+  {
+   "name": "result",
+   "meaning": "a reported outcome or conclusion"
+  },
+  {
+   "name": "tool",
+   "meaning": "software, instrument or assay platform"
+  },
+  {
+   "name": "concept",
+   "meaning": "a scientific concept that is not one of the above"
+  }
+ ],
+ "relations": [
+  {
+   "name": "uses",
+   "head": "method",
+   "tail": "material/tool/dataset/concept",
+   "meaning": "the head employs the tail"
+  },
+  {
+   "name": "evaluated_on",
+   "head": "method",
+   "tail": "dataset/task",
+   "meaning": "the head was measured on the tail"
+  },
+  {
+   "name": "outperforms",
+   "head": "method",
+   "tail": "method",
+   "meaning": "the head scores better than the tail"
+  },
+  {
+   "name": "underperforms",
+   "head": "method",
+   "tail": "method",
+   "meaning": "the head scores worse than the tail"
+  },
+  {
+   "name": "compares_with",
+   "head": "method",
+   "tail": "method",
+   "meaning": "the head is compared against the tail"
+  },
+  {
+   "name": "improves",
+   "head": "method",
+   "tail": "method",
+   "meaning": "the head is a modification of the tail"
+  },
+  {
+   "name": "reports",
+   "head": "method/result",
+   "tail": "metric",
+   "meaning": "the head reports the tail value"
+  },
+  {
+   "name": "supports",
+   "head": "result",
+   "tail": "result/concept",
+   "meaning": "the head is evidence for the tail"
+  },
+  {
+   "name": "contradicts",
+   "head": "result",
+   "tail": "result/concept",
+   "meaning": "the head conflicts with the tail"
+  },
+  {
+   "name": "part_of",
+   "head": "concept",
+   "tail": "concept",
+   "meaning": "the head is a component of the tail"
+  },
+  {
+   "name": "same_as",
+   "head": "concept",
+   "tail": "concept",
+   "meaning": "two denomination of one object, with evidence"
+  },
+  {
+   "name": "derived_from",
+   "head": "result",
+   "tail": "result",
+   "meaning": "the head is computed from the tail"
+  },
+  {
+   "name": "authored_by",
+   "head": "concept",
+   "tail": "researcher",
+   "meaning": "the head is credited to the tail"
+  }
+ ],
+ "allowed": [
+  {
+   "relation": "uses",
+   "head_types": [
+    "d",
+    "e",
+    "h",
+    "m",
+    "o",
+    "t"
+   ],
+   "tail_types": [
+    "concept",
+    "dataset",
+    "material",
+    "method",
+    "tool"
+   ]
+  },
+  {
+   "relation": "evaluated_on",
+   "head_types": [
+    "d",
+    "e",
+    "h",
+    "m",
+    "o",
+    "t"
+   ],
+   "tail_types": [
+    "dataset",
+    "task"
+   ]
+  },
+  {
+   "relation": "outperforms",
+   "head_types": [
+    "d",
+    "e",
+    "h",
+    "m",
+    "o",
+    "t"
+   ],
+   "tail_types": [
+    "concept",
+    "material",
+    "method"
+   ]
+  },
+  {
+   "relation": "underperforms",
+   "head_types": [
+    "d",
+    "e",
+    "h",
+    "m",
+    "o",
+    "t"
+   ],
+   "tail_types": [
+    "concept",
+    "material",
+    "method"
+   ]
+  },
+  {
+   "relation": "compares_with",
+   "head_types": [
+    "concept",
+    "method"
+   ],
+   "tail_types": [
+    "concept",
+    "method"
+   ]
+  },
+  {
+   "relation": "improves",
+   "head_types": [
+    "d",
+    "e",
+    "h",
+    "m",
+    "o",
+    "t"
+   ],
+   "tail_types": [
+    "concept",
+    "method"
+   ]
+  },
+  {
+   "relation": "reports",
+   "head_types": [
+    "method",
+    "result"
+   ],
+   "tail_types": [
+    "metric"
+   ]
+  },
+  {
+   "relation": "supports",
+   "head_types": [
+    "e",
+    "l",
+    "r",
+    "s",
+    "t",
+    "u"
+   ],
+   "tail_types": [
+    "concept",
+    "result"
+   ]
+  },
+  {
+   "relation": "contradicts",
+   "head_types": [
+    "e",
+    "l",
+    "r",
+    "s",
+    "t",
+    "u"
+   ],
+   "tail_types": [
+    "concept",
+    "result"
+   ]
+  },
+  {
+   "relation": "part_of",
+   "head_types": [
+    "c",
+    "c",
+    "e",
+    "n",
+    "o",
+    "p",
+    "t"
+   ],
+   "tail_types": [
+    "concept",
+    "method",
+    "task"
+   ]
+  },
+  {
+   "relation": "same_as",
+   "head_types": [
+    "concept",
+    "material",
+    "method"
+   ],
+   "tail_types": [
+    "concept",
+    "material",
+    "method"
+   ]
+  },
+  {
+   "relation": "derived_from",
+   "head_types": [
+    "e",
+    "l",
+    "r",
+    "s",
+    "t",
+    "u"
+   ],
+   "tail_types": [
+    "result"
+   ]
+  },
+  {
+   "relation": "authored_by",
+   "head_types": [
+    "concept",
+    "material",
+    "method",
+    "result"
+   ],
+   "tail_types": [
+    "researcher"
+   ]
+  }
+ ]
+}
