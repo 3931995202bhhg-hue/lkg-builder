@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "lkg-builder result",
+  "type": "object",
+  "required": ["case_id", "status", "graph", "entities", "relations", "queries", "sources",
+               "uncertainty", "limits"],
+  "properties": {
+    "case_id": {"type": "string"},
+    "status": {"enum": ["success", "partial", "unable", "refused"]},
+    "status_reasons": {"type": "array", "items": {"type": "string"}},
+    "task": {"type": "string"},
+    "graph": {
+      "type": "object",
+      "required": ["nodes", "edges"],
+      "properties": {
+        "nodes": {"type": "integer", "minimum": 0},
+        "edges": {"type": "integer", "minimum": 0},
+        "cross_paper_nodes": {"type": "integer", "minimum": 0},
+        "cross_paper_edges": {"type": "integer", "minimum": 0},
+        "merges": {"type": "integer", "minimum": 0},
+        "non_merges": {"type": "integer", "minimum": 0},
+        "conflicts": {"type": "integer", "minimum": 0},
+        "files": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "label", "source_ids", "evidence"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^node:"},
+          "type": {"enum": ["researcher", "method", "material", "task", "dataset",
+                            "metric", "result", "tool", "concept"]},
+          "label": {"type": "string", "minLength": 1},
+          "aliases": {"type": "array", "items": {"type": "string"}},
+          "source_ids": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+          "cross_paper": {"type": "boolean"},
+          "confidence": {"enum": ["high", "medium", "low"]},
+          "value": {"type": ["number", "string", "null"]},
+          "unit": {"type": ["string", "null"]},
+          "evidence": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/evidence"}}
+        }
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "head", "tail", "evidence"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^edge:"},
+          "type": {"type": "string"},
+          "head": {"type": "string"},
+          "tail": {"type": "string"},
+          "evidence_type": {"enum": ["direct", "inference"]},
+          "conditions": {"type": "array", "items": {"type": "string"}},
+          "evidence": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/evidence"}}
+        }
+      }
+    },
+    "queries": {
+      "type": "object",
+      "required": ["queries", "counts"],
+      "properties": {
+        "queries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["qid", "question", "status"],
+            "properties": {
+              "qid": {"type": "string"},
+              "kind": {"type": "string"},
+              "question": {"type": "string"},
+              "status": {"enum": ["success", "no_result"]},
+              "answer": {"type": "string"},
+              "evidence": {"type": "array", "items": {"$ref": "#/$defs/evidence"}}
+            }
+          }
+        },
+        "counts": {"type": "object"}
+      }
+    },
+    "merges": {"type": "array"},
+    "non_merges": {"type": "array"},
+    "conflicts": {"type": "array"},
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source_id"],
+        "properties": {"source_id": {"type": "string"}, "doi": {"type": ["string", "null"]},
+                       "title": {"type": ["string", "null"]}}
+      }
+    },
+    "uncertainty": {"type": "array", "items": {"type": "string"}},
+    "limits": {"type": "array", "items": {"type": "string"}},
+    "validation": {"type": "object"},
+    "run": {"type": "object"},
+    "change_log": {"type": "array"},
+    "figures": {"type": "array", "items": {"type": "string"}},
+    "output_contract": {"type": "object"},
+    "contract_values": {"type": "object"},
+    "contract_unmapped": {"type": "array", "items": {"type": "string"}}
+  },
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "required": ["pid", "quote", "start", "end"],
+      "properties": {
+        "pid": {"type": "string"},
+        "paragraph_id": {"type": "string"},
+        "section": {"type": ["string", "null"]},
+        "source_id": {"type": "string"},
+        "quote": {"type": "string", "minLength": 12},
+        "start": {"type": "integer", "minimum": 0},
+        "end": {"type": "integer", "minimum": 0}
+      }
+    }
+  }
+}
