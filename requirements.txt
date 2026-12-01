@@ -1,0 +1,2 @@
+﻿# The core pipeline is standard library only; nothing here needs installing.
+# Pillow is optional and is used only to draw figures/*.png.
