@@ -1,0 +1,50 @@
+{
+  "_note": "SYNTHETIC example paper A (primary). Demonstration fixture only; all values are invented.",
+  "paper_id": "10.5555/example.a.2024",
+  "title": "Ultraselective covalent organic framework membranes for monovalent/divalent ion separation",
+  "sections": [
+    {
+      "section": "Abstract",
+      "paragraphs": [
+        {
+          "paragraph_id": "abstract-p1",
+          "text": "Membranes that separate monovalent from divalent ions are central to brine concentration and resource recovery. Here we report a covalent organic framework membrane, COF-1, grown as a 90 nm film on a porous support. The COF-1 membrane achieves a NaCl rejection of 99.4% together with a water flux of 12.3 L m-2 h-1 bar-1 when fed a 500 ppm NaCl solution at 2 bar."
+        }
+      ]
+    },
+    {
+      "section": "Results",
+      "paragraphs": [
+        {
+          "paragraph_id": "sec2-p1",
+          "text": "COF-1 was synthesised from 1,3,5-triformylbenzene and p-phenylenediamine by solvothermal condensation at 120 degrees Celsius for 72 hours. The resulting powder was exfoliated and filtered onto a polyacrylonitrile support to give a defect-free selective layer."
+        },
+        {
+          "paragraph_id": "sec2-p2",
+          "text": "Ion rejection was measured in a dead-end filtration cell with single-salt feeds of 500 ppm NaCl and 500 ppm Na2SO4. The COF-1 membrane rejected 99.4% of Na+ from the NaCl feed and 98.9% of SO4 2- from the Na2SO4 feed, so the separation factor for Cl-/SO4 2- was 91."
+        },
+        {
+          "paragraph_id": "sec2-p3",
+          "text": "Under identical conditions the COF-1 membrane outperformed the polyamide membrane, which rejected 96.1% of Na+, and the graphene oxide membrane (GO-1, 40 nm flakes), which rejected 92.7% of Na+."
+        },
+        {
+          "paragraph_id": "sec3-p1",
+          "text": "The COF-1 membrane retained more than 95% of its initial flux after 120 hours of continuous operation, and no delamination was observed by cross-sectional electron microscopy."
+        },
+        {
+          "paragraph_id": "sec3-p2",
+          "text": "Molecular dynamics simulations indicate that the 1.4 nm pore of COF-1 partially dehydrates divalent anions, which explains the selectivity for monovalent salts."
+        }
+      ]
+    },
+    {
+      "section": "Conclusion",
+      "paragraphs": [
+        {
+          "paragraph_id": "concl-p1",
+          "text": "COF-1 combines a high water flux with a NaCl rejection above 99%, and it is therefore a promising candidate for monovalent/divalent ion separation."
+        }
+      ]
+    }
+  ]
+}
