@@ -1,0 +1,121 @@
+{
+ "_note": "SYNTHETIC aggregate paragraph index for the example corpus (demonstration only).",
+ "papers": [
+  {
+   "paper_id": "10.5555/example.a.2024",
+   "role": "primary",
+   "sections": [
+    {
+     "section": "Abstract",
+     "paragraphs": [
+      {
+       "paragraph_id": "abstract-p1",
+       "text": "Membranes that separate monovalent from divalent ions are central to brine concentration and resource recovery. Here we report a covalent organic framework membrane, COF-1, grown as a 90 nm film on a porous support. The COF-1 membrane achieves a NaCl rejection of 99.4% together with a water flux of 12.3 L m-2 h-1 bar-1 when fed a 500 ppm NaCl solution at 2 bar."
+      }
+     ]
+    },
+    {
+     "section": "Results",
+     "paragraphs": [
+      {
+       "paragraph_id": "sec2-p1",
+       "text": "COF-1 was synthesised from 1,3,5-triformylbenzene and p-phenylenediamine by solvothermal condensation at 120 degrees Celsius for 72 hours. The resulting powder was exfoliated and filtered onto a polyacrylonitrile support to give a defect-free selective layer."
+      },
+      {
+       "paragraph_id": "sec2-p2",
+       "text": "Ion rejection was measured in a dead-end filtration cell with single-salt feeds of 500 ppm NaCl and 500 ppm Na2SO4. The COF-1 membrane rejected 99.4% of Na+ from the NaCl feed and 98.9% of SO4 2- from the Na2SO4 feed, so the separation factor for Cl-/SO4 2- was 91."
+      },
+      {
+       "paragraph_id": "sec2-p3",
+       "text": "Under identical conditions the COF-1 membrane outperformed the polyamide membrane, which rejected 96.1% of Na+, and the graphene oxide membrane (GO-1, 40 nm flakes), which rejected 92.7% of Na+."
+      },
+      {
+       "paragraph_id": "sec3-p1",
+       "text": "The COF-1 membrane retained more than 95% of its initial flux after 120 hours of continuous operation, and no delamination was observed by cross-sectional electron microscopy."
+      },
+      {
+       "paragraph_id": "sec3-p2",
+       "text": "Molecular dynamics simulations indicate that the 1.4 nm pore of COF-1 partially dehydrates divalent anions, which explains the selectivity for monovalent salts."
+      }
+     ]
+    },
+    {
+     "section": "Conclusion",
+     "paragraphs": [
+      {
+       "paragraph_id": "concl-p1",
+       "text": "COF-1 combines a high water flux with a NaCl rejection above 99%, and it is therefore a promising candidate for monovalent/divalent ion separation."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "paper_id": "10.5555/example.b.2025",
+   "role": "secondary",
+   "sections": [
+    {
+     "section": "Methods",
+     "paragraphs": [
+      {
+       "paragraph_id": "sec1-p1",
+       "text": "COF1 was obtained from 1,3,5-triformylbenzene and p-phenylenediamine under the same solvothermal conditions reported previously, then dispersed in a water/ethanol mixture before interfacial polymerisation onto polysulfone."
+      },
+      {
+       "paragraph_id": "sec1-p2",
+       "text": "Rejection tests used single-salt feeds of 1000 ppm NaCl and 1000 ppm Na2SO4 at 2 bar in a cross-flow cell, with three coupons tested per condition."
+      }
+     ]
+    },
+    {
+     "section": "Results",
+     "paragraphs": [
+      {
+       "paragraph_id": "sec2-p1",
+       "text": "The COF-1 composite membrane reached 98.9% NaCl rejection at a 1000 ppm feed, together with a water flux of 15.1 L m-2 h-1 bar-1, which is higher than the flux of the filtration-made COF-1 membrane."
+      },
+      {
+       "paragraph_id": "sec2-p2",
+       "text": "For comparison, the graphene oxide membrane used in this study (GO-2, 12 nm flakes) retained 88.4% of Na+ under the same cross-flow conditions."
+      },
+      {
+       "paragraph_id": "sec2-p3",
+       "text": "The composite membrane lost 3% of its flux over 24 hours of cross-flow operation, and the selective layer remained intact."
+      },
+      {
+       "paragraph_id": "sec2-p4",
+       "text": "Four 30 cm by 30 cm sheets were produced in one batch, showing that interfacial polymerisation is compatible with roll-to-roll manufacture."
+      }
+     ]
+    },
+    {
+     "section": "Discussion",
+     "paragraphs": [
+      {
+       "paragraph_id": "sec3-p1",
+       "text": "The rejection difference between the two COF-1 membrane preparations is consistent with the different feed concentrations, so the two results should not be compared without that condition."
+      }
+     ]
+    },
+    {
+     "section": "Conclusion",
+     "paragraphs": [
+      {
+       "paragraph_id": "sec4-p1",
+       "text": "Interfacial polymerisation delivers COF-1 composite membranes at module scale while keeping NaCl rejection close to 99%."
+      }
+     ]
+    },
+    {
+     "section": "abstract",
+     "paragraphs": [
+      {
+       "paragraph_id": "abstract-p1",
+       "text": "Thin-film composite membranes are needed at module scale, but selective layers of covalent organic frameworks are usually prepared by filtration, which does not scale. We fabricated COF1 (hereafter COF-1) composite membranes by interfacial polymerisation on a polysulfone support. At a 1000 ppm NaCl feed the COF-1 membrane reached 98.9% NaCl rejection and a water flux of 15.1 L m-2 h-1 bar-1."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
