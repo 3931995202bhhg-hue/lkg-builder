@@ -1,0 +1,64 @@
+{
+  "_comment": "Minimal shape of a claims file. Copy it, replace the ids/quotes with real ones from `cli.py paragraphs`, and run `cli.py check` until it reports 0 errors. Every quote must be an exact substring of the paragraph text after normalisation.",
+  "task": {"question": "the case question, copied from task.md"},
+  "entities": [
+    {
+      "eid": "E01",
+      "label": "the object's own spelling in the paper",
+      "type": "method",
+      "aliases": ["other denomination, only if a quoted passage uses it"],
+      "confidence": "high",
+      "evidence": [
+        {"pid": "P1#abstract-p1", "quote": "the sentence, copied verbatim, that names this object"}
+      ]
+    },
+    {
+      "eid": "E02",
+      "label": "a metric the paper reports",
+      "type": "metric",
+      "value": 0.0,
+      "unit": "%",
+      "confidence": "high",
+      "evidence": [
+        {"pid": "P1#sec2-p2", "quote": "the sentence that reports the number"}
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "rid": "R01",
+      "type": "uses",
+      "head": "E01",
+      "tail": "E02",
+      "evidence_type": "direct",
+      "conditions": ["dataset or condition copied from the text"],
+      "evidence": [
+        {"pid": "P1#sec2-p1", "quote": "the sentence that states the relation"}
+      ]
+    }
+  ],
+  "merges": [
+    {
+      "canonical": "E01",
+      "merged": [],
+      "basis": "why these are one object",
+      "evidence": [
+        {"pid": "P2#abstract-p1", "quote": "a passage that uses the alias for this object"}
+      ]
+    }
+  ],
+  "non_merges": [
+    {
+      "entities": ["E01", "E02"],
+      "reason": "why these look alike and are nevertheless different objects",
+      "evidence": [
+        {"pid": "P1#sec2-p3", "quote": "the qualifier that distinguishes them"}
+      ]
+    }
+  ],
+  "queries": [
+    {"qid": "Q1", "kind": "cross_paper", "question": "Which objects do both papers attest?", "params": {}},
+    {"qid": "Q2", "kind": "relation", "question": "Which comparisons does the corpus state?", "params": {"type": "outperforms"}},
+    {"qid": "Q3", "kind": "conflicts", "question": "Where do the papers disagree?", "params": {}}
+  ]
+}
