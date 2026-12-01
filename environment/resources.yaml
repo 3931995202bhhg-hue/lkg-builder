@@ -1,0 +1,84 @@
+# Resource manifest — lkg-builder
+#
+# Entry point declared by the platform. Every path is relative to the submission root.
+# The core pipeline is standard library only; PDFs are not needed by this task (the corpus
+# arrives as JSON/JATS), so nothing here requires a network or a GPU.
+
+schema: resources/v1
+skill:
+  name: lkg-builder
+  version: 1.0.0
+  entry: SKILL.md
+  license: MIT
+
+runtime:
+  python: ">=3.9"
+  stdlib_only: true
+  optional:
+    - name: Pillow
+      version: ">=9.0"
+      purpose: rendering figures/*.png; without it the JSON graph is unaffected
+      required: false
+  verified_against:
+    python: "3.12.14"
+    pillow: "12.3.0"
+
+entrypoints:
+  manifest: src/reproduce.py
+  cli: scripts/cli.py
+  selftest: scripts/selftest.py
+  module: scripts/lkg/
+
+inputs:
+  required:
+    - path: /input/case.json
+      kind: json
+      note: case_id, task, output_contract
+  optional:
+    - path: /input/task.md
+      kind: markdown
+    - path: /input/corpus-manifest.json
+      kind: json
+      note: per paper DOI, authors, licence, sha256
+    - path: /input/material.json
+      kind: json
+      note: aggregate paragraph index across the papers
+    - path: /input/primary-material.json
+      kind: json
+    - path: /input/secondary-material.json
+      kind: json
+    - path: /input/secondary-publisher.xml
+      kind: jats
+  authored:
+    - path: /app/work/claims.json
+      note: entities, relations, merges, non_merges, queries — schema in references/field-dictionary.md
+
+outputs:
+  - path: /app/output/result.json
+    kind: json
+    required: true
+    schema: templates/result.schema.json
+  - path: /app/output/graph.json
+    kind: json
+  - path: /app/output/graph-jsonld.json
+    kind: jsonld
+  - path: /app/output/nodes.csv
+    kind: csv
+  - path: /app/output/edges.csv
+    kind: csv
+  - path: /app/output/graph.graphml
+    kind: graphml
+  - path: /app/output/queries.json
+    kind: json
+  - path: /app/output/validation.json
+    kind: json
+  - path: /app/output/figures/*.png
+    kind: png
+
+limits:
+  max_text_files: 50
+  max_file_bytes: 512000
+  max_total_bytes: 2097152
+  symlinks: forbidden
+  network: none
+  determinism: identical corpus + claims produce identical node ids, edge ids and offsets
