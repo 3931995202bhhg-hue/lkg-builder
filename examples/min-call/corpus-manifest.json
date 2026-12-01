@@ -1,0 +1,26 @@
+{
+  "corpus": "example-two-paper",
+  "note": "SYNTHETIC example corpus shipped to demonstrate the interface. It is not a platform case and none of its numbers are real measurements.",
+  "papers": [
+    {
+      "source_id": "10.5555/example.a.2024",
+      "doi": "10.5555/example.a.2024",
+      "title": "Ultraselective covalent organic framework membranes for monovalent/divalent ion separation",
+      "authors": ["L. Example", "M. Sample"],
+      "year": 2024,
+      "license": "CC-BY-4.0 (synthetic example)",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000001",
+      "role": "primary"
+    },
+    {
+      "source_id": "10.5555/example.b.2025",
+      "doi": "10.5555/example.b.2025",
+      "title": "Scalable COF1 composite membranes by interfacial polymerisation",
+      "authors": ["R. Illustration", "S. Fixture"],
+      "year": 2025,
+      "license": "CC-BY-4.0 (synthetic example)",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000002",
+      "role": "secondary"
+    }
+  ]
+}
